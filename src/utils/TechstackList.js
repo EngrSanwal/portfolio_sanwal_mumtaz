@@ -7,9 +7,9 @@ import {
   SiReact,
   SiFigma,
   SiMongodb,
-  SiMysql,
+  SiPostgresql,
   SiGithub,
-  SiExpress,
+  SiExpress, 
   SiCanva
 } from "react-icons/si";
 export const TechstackList = [
@@ -50,38 +50,38 @@ export const TechstackList = [
   },
   {
     _id: 8,
-    name: "Figma ",
-    icon: SiFigma,
-  },
-  {
-    _id: 9,
-    name: "React Native ",
-    icon: SiReact,
-  },
-  {
-    _id: 10,
     name: "Node JS ",
     icon: FaNodeJs,
   },
   {
-    _id: 11,
+    _id: 9,
     name: "Express JS ",
     icon: SiExpress,
   },
   {
-    _id: 12,
+    _id: 10,
     name: "Mongodb ",
     icon: SiMongodb,
   },
   {
+    _id: 11,
+    name: "PostgreSQL ",
+    icon: SiPostgresql,
+  },
+  {
+    _id: 12,
+    name: "Git / Github ",
+    icon: SiGithub,
+  },
+  {
     _id: 13,
-    name: "SQL ",
-    icon: SiMysql,
+    name: "Figma ",
+    icon: SiFigma,
   },
   {
     _id: 14,
-    name: "Git / Github ",
-    icon: SiGithub,
+    name: "React Native ",
+    icon: SiReact,
   },
   {
     _id: 15,

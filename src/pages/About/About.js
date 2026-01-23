@@ -21,10 +21,9 @@ const About = () => {
             
              <h1>About me</h1>
 <p>
-  I’m Sanwal Mumtaz, a Full-Stack MERN Developer specializing in MongoDB, Express.js, React.js, Node.js, and Next.js, with growing expertise in React Native for cross-platform mobile apps.<br/>
+ I’m Sanwal Mumtaz, a Full-Stack Developer (MERN / PERN) specializing in React.js, Next.js, Node.js, Express, MongoDB, and PostgreSQL.<br/>
 
-  I have experience building scalable web applications, real-time systems, and optimized APIs, along with strong skills in SEO and website performance improvement. I’ve worked with clients on platforms like Fiverr, completed a 3-month internship as a Full Stack Developer at Sarban Foundation, developed complete projects, and also shared my knowledge by creating a React.js course on Udemy. Here is the link to my created Course:<br/>
-
+I build scalable web applications, secure APIs, and real-time systems, with professional development experience since 2023, production-grade project delivery, and experience as a Udemy React.js instructor.<br/>
    <a href="https://www.udemy.com/course/complete-guide-to-reactjs-new-version19-inc-nextjs-14/?referralCode=8248276742EC52A609C1" target="_blank" rel="noreferrer"
    style={{
     marginTop: "10px",

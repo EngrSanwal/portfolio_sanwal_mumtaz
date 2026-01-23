@@ -1,6 +1,6 @@
 import React from "react";
 import "./Menus.css";
-import imgg from "../../assets/pics/my.jpeg";
+import imgg from "../../assets/pics/my.png";
 import Zoom from "react-reveal/Zoom";
 import Fade from "react-reveal/Fade";
 import { Link } from "react-scroll";

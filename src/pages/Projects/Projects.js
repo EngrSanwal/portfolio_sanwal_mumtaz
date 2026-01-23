@@ -13,8 +13,7 @@ const Projects = () => {
         </h2>
         <hr />
         <p className="pb-3 text-center">
-          A showcase of my full-stack MERN capabilities, transforming ideas into performant and user-centric web applications. Each project demonstrates my proficiency in building scalable backend APIs with Node.js and Express, designing dynamic frontends with React, and managing data efficiently with MongoDB. From a feature-rich Food Delivery platform to intuitive productivity tools, I architect solutions that deliver real-world value and exceptional user experiences.
-             </p>
+          A showcase of my full-stack MERN/PERN expertise, building scalable, high-performance web applications. These projects demonstrate secure APIs, dynamic React/Next.js interfaces, and efficient data handling with MongoDB and PostgreSQL, delivering reliable, user-focused solutions.   </p>
         {/* card design */}
         <div className="row" id="ads">
           <Spin>

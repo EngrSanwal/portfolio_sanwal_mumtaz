@@ -31,7 +31,7 @@ const Home = () => {
                   strings: [
                     "FullStack Developer!",
                     "MERN Stack Developer!",
-                    "React Native developer!",
+                    "PERN Stack developer!",
                   ],
                   autoStart: true,
                   loop: true,

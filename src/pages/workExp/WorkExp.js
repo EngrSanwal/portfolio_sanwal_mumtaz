@@ -33,8 +33,7 @@ const WorkExp = () => {
                 Fiverr+Independent Clients, pvt ltd
               </h4>
               <p>
-                Developed scalable full-stack applications using the MERN stack, creating dynamic React.js interfaces, secure Node.js/Express APIs, and optimized MongoDB databases for seamless performance across all devices and browsers.”
-              </p>
+               Developed scalable full-stack applications using the MERN/PERN stack, building dynamic React.js interfaces, secure Node.js/Express APIs, and optimized MongoDB/PostgreSQL databases for consistent performance across devices and browsers. </p>
             </VerticalTimelineElement>
             <VerticalTimelineElement
               className="vertical-timeline-element--work"

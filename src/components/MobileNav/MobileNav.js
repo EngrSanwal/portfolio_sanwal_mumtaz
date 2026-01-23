@@ -7,7 +7,7 @@ import {
   FcBiotech,
   FcBusinessContact,
   FcHome,
-  FcPortraitMode,
+  FcPortraitMode, 
   FcReadingEbook,
   FcVideoProjector,
 } from "react-icons/fc";
